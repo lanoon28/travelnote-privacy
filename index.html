@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Note 개인정보 처리방침</title>
+<style>
+  :root { color-scheme: light dark; --ink:#14182A; --ink2:#3B4258; --line:#DDE2EA; --bg:#F4F6F9; --card:#FFFFFF; --accent:#2456E6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#ECEFF5; --ink2:#B9C3DB; --line:#2C3F70; --bg:#0B1430; --card:#0F1B3D; --accent:#4D86FF; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; line-height:1.7; word-break:keep-all; overflow-wrap:break-word; }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:1.6rem; line-height:1.3; margin:0 0 4px; }
+  .date { color:var(--ink2); margin:0 0 28px; }
+  h2 { font-size:1.1rem; margin:32px 0 8px; padding-top:20px; border-top:1px solid var(--line); }
+  p, li { font-size:1rem; }
+  ul { padding-left:1.2em; margin:0 0 1em; }
+  .table { overflow-x:auto; margin:0 0 1em; }
+  table { border-collapse:collapse; width:100%; background:var(--card); font-size:.95rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th, td:first-child { white-space:nowrap; }
+  a { color:var(--accent); }
+  @media (max-width: 600px) {
+    table, tbody, tr, td { display:block; width:auto; }
+    thead { display:none; }
+    table { background:none; }
+    tr { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:4px 12px; margin:0 0 10px; }
+    td { border:0; padding:6px 0; }
+    td + td { border-top:1px solid var(--line); }
+    td[data-label]::before { content:attr(data-label); display:block; font-size:.85rem; color:var(--ink2); }
+    td:first-child { font-weight:700; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Travel Note 개인정보 처리방침</h1>
+<p class="date">시행일: 2026년 12월 14일</p>
+<p>Travel Note(이하 "앱")는 여행 일정, 경비, 준비물을 휴대폰 안에 적어 두는 앱입니다. 이 방침은 앱이 어떤 정보를 어디에 두고, 무엇을 밖으로 보내는지 설명합니다.</p>
+<h2>1. 모으는 정보</h2>
+<p>앱 개발자는 사용자의 정보를 모으지 않습니다. 앱에는 계정, 로그인, 서버, 광고, 사용 통계 수집이 없습니다.</p>
+<h2>2. 휴대폰 안에 두는 정보</h2>
+<p>사용자가 적은 여행(이름, 날짜, 같이 가는 사람 이름, 장소, 메모, 지출, 준비물, 여행 기록)과 앱 설정은 휴대폰의 앱 전용 저장 공간에만 저장됩니다. 휴대폰의 클라우드 백업으로도 올리지 않습니다. 휴대폰을 바꿀 때 케이블이나 Wi-Fi로 옮기면 여행도 함께 옮겨집니다. 앱을 지우면 함께 지워집니다.</p>
+<p>사용자가 직접 하거나 켜 둔 기능으로만 정보가 앱 밖으로 나갑니다.</p>
+<ul>
+  <li><strong>백업 저장:</strong> 사용자가 고른 곳(내 파일, 드라이브 등)에 모든 여행을 파일로 저장합니다.</li>
+  <li><strong>자동 백업:</strong> 사용자가 설정에서 켜고 고른 폴더 하나에만, 여행이 바뀔 때마다 모든 여행의 백업 파일을 씁니다(하루에 한 파일, 최근 10개를 남기고 앱이 만든 더 오래된 백업 파일만 지웁니다). 그 폴더가 클라우드 서비스(예: Google 드라이브)의 폴더이면 파일은 그 서비스로 올라가며, 그 뒤는 그 서비스의 처리방침을 따릅니다. 앱이 직접 인터넷으로 보내는 것은 없습니다. 끄면 더 쓰지 않으며, 이미 쓴 파일은 지우지 않습니다.</li>
+  <li><strong>보내기:</strong> 일정 이미지, 동선 이미지, 여행 파일, 정산 내역, 경비 표, 캘린더 파일을 사용자가 고른 앱(메신저 등)으로 보냅니다.</li>
+</ul>
+<h2>3. 인터넷으로 오가는 것</h2>
+<p>앱은 아래 세 가지 기능에서만 인터넷을 씁니다. 어느 경우에도 여행 내용은 보내지 않습니다.</p>
+<div class="table"><table>
+  <thead><tr><th>기능</th><th>보내는 곳</th><th>보내는 것</th></tr></thead>
+  <tbody>
+    <tr><td>지도 크게 보기</td><td data-label="보내는 곳">OpenFreeMap(openfreemap.org)</td><td data-label="보내는 것">화면에 보이는 지역의 지도 조각 요청</td></tr>
+    <tr><td>오늘 환율</td><td data-label="보내는 곳">ExchangeRate-API(exchangerate-api.com)</td><td data-label="보내는 것">원화 기준 환율 요청(하루 한 번, 설정에서 끌 수 있음)</td></tr>
+    <tr><td>장소 찾기</td><td data-label="보내는 곳">휴대폰의 위치 서비스(대개 Google). 짧은 지도 링크는 그 링크의 Google(maps.app.goo.gl, goo.gl) 또는 네이버(naver.me)</td><td data-label="보내는 것">사용자가 찾는 장소 이름과 찾을 지역의 범위, 지도에서 고른 위치(주소를 찾을 때), 사용자가 붙여 넣은 짧은 지도 링크(원래 링크와 위치를 읽을 때)</td></tr>
+  </tbody>
+</table></div>
+<p>이 요청들에는 기기의 인터넷 주소(IP)가 함께 전달될 수 있으며, 각 서비스의 처리방침을 따릅니다. 앱은 휴대폰의 현재 위치를 쓰지 않으며 위치 권한을 요청하지 않습니다.</p>
+<p>길찾기를 누르면 목적지가 Google 지도 앱이나 웹으로 넘어갑니다. 그 뒤는 Google의 처리방침을 따릅니다.</p>
+<h2>4. 권한</h2>
+<ul>
+  <li>인터넷, 네트워크 상태: 위 세 기능에 씁니다.</li>
+  <li>알림: 사용자가 설정에서 "일정 알림"을 켰을 때만 요청합니다. 알림은 휴대폰 안에서 일정에 적은 시각으로 만들며, 어디로도 보내지 않습니다.</li>
+  <li>부팅 후 실행: 휴대폰을 다시 켠 뒤 일정 알림의 예약을 되살리는 데만 씁니다.</li>
+  <li>알람 및 리마인더: 일정 알림을 제시간에 띄우는 데만 씁니다. Android 14부터는 사용자가 휴대폰 설정에서 허용해야 쓰이며, 허용하지 않아도 알림은 몇 분 늦게 옵니다.</li>
+  <li>저장소 권한은 요청하지 않습니다. 자동 백업은 사용자가 휴대폰의 폴더 선택 화면에서 고른 폴더 하나에만 쓸 수 있으며, 자동 백업을 끄면 그 접근도 돌려줍니다.</li>
+</ul>
+<h2>5. 어린이</h2>
+<p>앱은 어린이를 대상으로 하지 않습니다.</p>
+<h2>6. 바뀔 때</h2>
+<p>이 방침이 바뀌면 이 페이지와 앱 업데이트 안내에 알립니다.</p>
+<h2>7. 문의</h2>
+<p>문의: <a href="mailto:lanoon428@gmail.com">lanoon428@gmail.com</a></p>
+</main>
+</body>
+</html>
